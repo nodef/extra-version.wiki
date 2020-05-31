@@ -6,6 +6,7 @@ version.next(x, [s], [fn]);
 // s:  version step (0.0.1)
 // fn: next function (xv, sv)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-version/next
 [:vhs:]: https://asciinema.org/a/335502
 [:package:]: https://www.npmjs.com/package/@extra-version/next

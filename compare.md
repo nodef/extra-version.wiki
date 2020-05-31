@@ -8,6 +8,7 @@ version.compare(x, y, [fc], [fm]);
 // fm: map function (v, i, x)
 // --> x<y: -ve, x=y: 0, x>y: +ve
 ```
+
 [:running:]: https://npm.runkit.com/@extra-version/compare
 [:vhs:]: https://asciinema.org/a/335497
 [:package:]: https://www.npmjs.com/package/@extra-version/compare

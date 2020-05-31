@@ -7,6 +7,7 @@ version.parse(s, [i], [lvl]);
 // lvl: permissive level, 0-4/-1 (0 => none)
 // --> [end index, version], or [-1, null]
 ```
+
 [:running:]: https://npm.runkit.com/@extra-version/parse
 [:vhs:]: https://asciinema.org/a/335503
 [:package:]: https://www.npmjs.com/package/@extra-version/parse

@@ -3,6 +3,7 @@ Regular expression to check a semver string. [:running:] [:vhs:] [:package:] [:m
 ```javascript
 version.RVERSION;
 ```
+
 [:running:]: https://npm.runkit.com/@extra-version/rversion
 [:vhs:]: https://asciinema.org/a/335496
 [:package:]: https://www.npmjs.com/package/@extra-version/rversion
