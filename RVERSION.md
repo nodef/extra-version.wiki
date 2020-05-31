@@ -4,6 +4,20 @@ Regular expression to check a semver string. [:running:] [:vhs:] [:package:] [:m
 version.RVERSION;
 ```
 
+```javascript
+const version = require('extra-version');
+
+version.RVERSION.test('1.2');
+// false
+
+version.RVERSION.test('1.2.0');
+// true (this regexp only matches exact semver)
+```
+
+### references
+
+- [semver: @isaacs](https://www.npmjs.com/package/semver)
+
 [:running:]: https://npm.runkit.com/@extra-version/rversion
 [:vhs:]: https://asciinema.org/a/335496
 [:package:]: https://www.npmjs.com/package/@extra-version/rversion

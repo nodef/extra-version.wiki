@@ -4,6 +4,19 @@ Defines first patch version. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 version.PATCH;
 ```
 
+```javascript
+const version = require('extra-version');
+
+var x = version.from('1.2');
+var y = version.next(x, version.PATCH);
+y.toString();
+// '1.2.1'
+```
+
+### references
+
+- [semver: @isaacs](https://www.npmjs.com/package/semver)
+
 [:running:]: https://npm.runkit.com/@extra-version/patch
 [:vhs:]: https://asciinema.org/a/335495
 [:package:]: https://www.npmjs.com/package/@extra-version/patch

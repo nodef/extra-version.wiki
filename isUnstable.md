@@ -5,6 +5,26 @@ version.isUnstable(x);
 // x: a version
 ```
 
+```javascript
+const version = require('extra-version');
+
+var x = version.from('1.2');
+version.isUnstable(x);
+// false
+
+var x = version.from('0.2');
+version.isUnstable(x);
+// true
+
+var x = version.from('1.2-alpha');
+version.isUnstable(x);
+// true
+```
+
+### references
+
+- [semver: @isaacs](https://www.npmjs.com/package/semver)
+
 [:running:]: https://npm.runkit.com/@extra-version/is-unstable
 [:vhs:]: https://asciinema.org/a/335501
 [:package:]: https://www.npmjs.com/package/@extra-version/is-unstable

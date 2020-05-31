@@ -1,10 +1,45 @@
 Converts value to version. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [from], [parse], [stringify].
 
 ```javascript
 version.from(v);
 // v: a value
 // --> version, or null
 ```
+
+```javascript
+const version = require('extra-version');
+
+var x = version.from('1.2');
+x.toString();
+// '1.2.0'
+
+var x = version.from(1.2);
+x.toString();
+// '1.2.0'
+
+var x = version.from('v1.2.3.4');
+x.toString();
+// '1.2.3+4'
+
+var x = version.from('v1.2.3-beta.1+sha.5114f85');
+x;
+// Version {
+//   major: 1,
+//   minor: 2,
+//   patch: 3,
+//   prerelease: [ 'beta', '1' ],
+//   buildmetadata: [ 'sha', '5114f85' ]
+// }
+```
+
+### references
+
+- [semver: @isaacs](https://www.npmjs.com/package/semver)
+- [semver-utils : @coolaj86](https://www.npmjs.com/package/semver-utils)
+- [semver-parser: @asamuzaK](https://www.npmjs.com/package/semver-parser)
+- [parse-semver: @tunnckocore](https://www.npmjs.com/package/parse-semver)
+- [Array.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 
 [:running:]: https://npm.runkit.com/@extra-version/from
 [:vhs:]: https://asciinema.org/a/335498

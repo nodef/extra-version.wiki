@@ -7,6 +7,34 @@ version.next(x, [s], [fn]);
 // fn: next function (xv, sv)
 ```
 
+```javascript
+const version = require('extra-version');
+
+var x = version.from('1.2');
+var y = version.next(x, version.PATCH);
+y.toString();
+// '1.2.1'
+
+var y = version.next(x, version.MAJOR);
+y.toString();
+// '2.0.0'
+
+var x = version.from('1.2-1.1');
+var s = version.from('0.0-1.0');
+var y = version.next(x, s);
+y.toString();
+// '1.2.0-2.0'
+
+var s = version.from('2.0-0.0');
+var y = version.next(x, y);
+y.toString();
+// '3.0.0-0.0'
+```
+
+### references
+
+- [semver: @isaacs](https://www.npmjs.com/package/semver)
+
 [:running:]: https://npm.runkit.com/@extra-version/next
 [:vhs:]: https://asciinema.org/a/335502
 [:package:]: https://www.npmjs.com/package/@extra-version/next

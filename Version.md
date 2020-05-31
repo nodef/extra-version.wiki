@@ -9,6 +9,27 @@ version.Version([major], [minor], [patch], [prerelease], [buildmetadata]);
 // buildmetadata: build metadata (null)
 ```
 
+```javascript
+const version = require('extra-version');
+
+var x = version.Version(1, 2);
+x.toString();
+// '1.2.0'
+
+var x = version.Version(1, 2, 0);
+x.toString();
+// '1.2.0'
+
+var x = version.Version(1, 2, 3, null, [4]);
+x.toString();
+// '1.2.3+4'
+```
+
+### references
+
+- [semver: @isaacs](https://www.npmjs.com/package/semver)
+- [semver-utils : @coolaj86](https://www.npmjs.com/package/semver-utils)
+
 [:running:]: https://npm.runkit.com/@extra-version/version
 [:vhs:]: https://asciinema.org/a/335513
 [:package:]: https://www.npmjs.com/package/@extra-version/version

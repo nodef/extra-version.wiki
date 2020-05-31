@@ -1,4 +1,5 @@
 Converts string to version. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+> Similar: [from], [parse], [stringify].
 
 ```javascript
 version.parse(s, [i], [lvl]);
@@ -7,6 +8,57 @@ version.parse(s, [i], [lvl]);
 // lvl: permissive level, 0-4/-1 (0 => none)
 // --> [end index, version], or [-1, null]
 ```
+
+```javascript
+const version = require('extra-version');
+
+version.parse('1.2');
+[-1, null] // not a semver
+
+version.parse('1.2.0');
+// [
+//   5,             ^ end index
+//   Version {
+//     major: 1,
+//     minor: 2,
+//     patch: 0,
+//     prerelease: [],
+//     buildmetadata: []
+//   }
+// ]
+
+version.parse('lagaan@1.2.3.4', 7);
+// [                  ^ start here
+//   12,                   ^ end index
+//   Version {
+//     major: 1,
+//     minor: 2,
+//     patch: 3,
+//     prerelease: [],
+//     buildmetadata: []
+//   }
+// ]
+
+version.parse('lagaan@1.2.3.4', 7, -1);
+// [                  ^ start here  ^ permit any error
+//   14,                     ^ end index
+//   Version {
+//     major: 1,
+//     minor: 2,
+//     patch: 3,
+//     prerelease: [],
+//     buildmetadata: [ '4' ]
+//   }
+// ]
+```
+
+### references
+
+- [semver: @isaacs](https://www.npmjs.com/package/semver)
+- [semver-utils : @coolaj86](https://www.npmjs.com/package/semver-utils)
+- [semver-parser: @asamuzaK](https://www.npmjs.com/package/semver-parser)
+- [parse-semver: @tunnckocore](https://www.npmjs.com/package/parse-semver)
+- [JSON.parse: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 
 [:running:]: https://npm.runkit.com/@extra-version/parse
 [:vhs:]: https://asciinema.org/a/335503
