@@ -48,3 +48,5 @@ version.compare(x, y, null, v => v==='alpha'? '1':'0');
 [:package:]: https://www.npmjs.com/package/@extra-version/compare
 [:moon:]: https://www.npmjs.com/package/@extra-version/compare.min
 [:ledger:]: https://unpkg.com/@extra-version/compare/
+[compare]: https://github.com/nodef/extra-version/wiki/compare
+[isEqual]: https://github.com/nodef/extra-version/wiki/isEqual

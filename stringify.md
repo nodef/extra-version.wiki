@@ -33,3 +33,6 @@ version.stringify(x);
 [:package:]: https://www.npmjs.com/package/@extra-version/stringify
 [:moon:]: https://www.npmjs.com/package/@extra-version/stringify.min
 [:ledger:]: https://unpkg.com/@extra-version/stringify/
+[from]: https://github.com/nodef/extra-version/wiki/from
+[parse]: https://github.com/nodef/extra-version/wiki/parse
+[stringify]: https://github.com/nodef/extra-version/wiki/stringify

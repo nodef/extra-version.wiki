@@ -46,3 +46,6 @@ x;
 [:package:]: https://www.npmjs.com/package/@extra-version/from
 [:moon:]: https://www.npmjs.com/package/@extra-version/from.min
 [:ledger:]: https://unpkg.com/@extra-version/from/
+[from]: https://github.com/nodef/extra-version/wiki/from
+[parse]: https://github.com/nodef/extra-version/wiki/parse
+[stringify]: https://github.com/nodef/extra-version/wiki/stringify

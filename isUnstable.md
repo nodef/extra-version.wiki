@@ -1,4 +1,4 @@
-Checks if version is a pre-release. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
+Checks if version is major 0, or pre-release. [:running:] [:vhs:] [:package:] [:moon:] [:ledger:]
 
 ```javascript
 version.isUnstable(x);

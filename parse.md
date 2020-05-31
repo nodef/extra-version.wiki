@@ -65,3 +65,6 @@ version.parse('lagaan@1.2.3.4', 7, -1);
 [:package:]: https://www.npmjs.com/package/@extra-version/parse
 [:moon:]: https://www.npmjs.com/package/@extra-version/parse.min
 [:ledger:]: https://unpkg.com/@extra-version/parse/
+[from]: https://github.com/nodef/extra-version/wiki/from
+[parse]: https://github.com/nodef/extra-version/wiki/parse
+[stringify]: https://github.com/nodef/extra-version/wiki/stringify
