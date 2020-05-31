@@ -21,7 +21,6 @@ version.is(null);
 - [semver: @isaacs](https://www.npmjs.com/package/semver)
 
 [:running:]: https://npm.runkit.com/@extra-version/is
-[:vhs:]: https://asciinema.org/a/335499
 [:package:]: https://www.npmjs.com/package/@extra-version/is
 [:moon:]: https://www.npmjs.com/package/@extra-version/is.min
 [:ledger:]: https://unpkg.com/@extra-version/is/

@@ -29,7 +29,6 @@ version.stringify(x);
 - [JSON.stringify: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/stringify)
 
 [:running:]: https://npm.runkit.com/@extra-version/stringify
-[:vhs:]: https://asciinema.org/a/335504
 [:package:]: https://www.npmjs.com/package/@extra-version/stringify
 [:moon:]: https://www.npmjs.com/package/@extra-version/stringify.min
 [:ledger:]: https://unpkg.com/@extra-version/stringify/

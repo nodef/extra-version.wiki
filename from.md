@@ -42,7 +42,6 @@ x;
 - [Array.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
 
 [:running:]: https://npm.runkit.com/@extra-version/from
-[:vhs:]: https://asciinema.org/a/335498
 [:package:]: https://www.npmjs.com/package/@extra-version/from
 [:moon:]: https://www.npmjs.com/package/@extra-version/from.min
 [:ledger:]: https://unpkg.com/@extra-version/from/

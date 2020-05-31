@@ -19,7 +19,6 @@ version.RVERSION.test('1.2.0');
 - [semver: @isaacs](https://www.npmjs.com/package/semver)
 
 [:running:]: https://npm.runkit.com/@extra-version/rversion
-[:vhs:]: https://asciinema.org/a/335496
 [:package:]: https://www.npmjs.com/package/@extra-version/rversion
 [:moon:]: https://www.npmjs.com/package/@extra-version/rversion.min
 [:ledger:]: https://unpkg.com/@extra-version/rversion/

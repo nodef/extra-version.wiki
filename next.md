@@ -36,7 +36,6 @@ y.toString();
 - [semver: @isaacs](https://www.npmjs.com/package/semver)
 
 [:running:]: https://npm.runkit.com/@extra-version/next
-[:vhs:]: https://asciinema.org/a/335502
 [:package:]: https://www.npmjs.com/package/@extra-version/next
 [:moon:]: https://www.npmjs.com/package/@extra-version/next.min
 [:ledger:]: https://unpkg.com/@extra-version/next/

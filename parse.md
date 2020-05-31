@@ -61,7 +61,6 @@ version.parse('lagaan@1.2.3.4', 7, -1);
 - [JSON.parse: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/JSON/parse)
 
 [:running:]: https://npm.runkit.com/@extra-version/parse
-[:vhs:]: https://asciinema.org/a/335503
 [:package:]: https://www.npmjs.com/package/@extra-version/parse
 [:moon:]: https://www.npmjs.com/package/@extra-version/parse.min
 [:ledger:]: https://unpkg.com/@extra-version/parse/

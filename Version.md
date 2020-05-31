@@ -31,7 +31,6 @@ x.toString();
 - [semver-utils : @coolaj86](https://www.npmjs.com/package/semver-utils)
 
 [:running:]: https://npm.runkit.com/@extra-version/version
-[:vhs:]: https://asciinema.org/a/335513
 [:package:]: https://www.npmjs.com/package/@extra-version/version
 [:moon:]: https://www.npmjs.com/package/@extra-version/version.min
 [:ledger:]: https://unpkg.com/@extra-version/version/

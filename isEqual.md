@@ -35,7 +35,6 @@ version.isEqual(x, y, null, v => v==='alpha'? '1':v);
 - [String.Compare: .NET](https://docs.microsoft.com/en-us/dotnet/api/system.string.compare?view=netframework-4.8)
 
 [:running:]: https://npm.runkit.com/@extra-version/is-equal
-[:vhs:]: https://asciinema.org/a/335500
 [:package:]: https://www.npmjs.com/package/@extra-version/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-version/is-equal.min
 [:ledger:]: https://unpkg.com/@extra-version/is-equal/

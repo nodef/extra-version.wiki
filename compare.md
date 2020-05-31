@@ -44,7 +44,6 @@ version.compare(x, y, null, v => v==='alpha'? '1':'0');
 - [String.Compare: .NET](https://docs.microsoft.com/en-us/dotnet/api/system.string.compare?view=netframework-4.8)
 
 [:running:]: https://npm.runkit.com/@extra-version/compare
-[:vhs:]: https://asciinema.org/a/335497
 [:package:]: https://www.npmjs.com/package/@extra-version/compare
 [:moon:]: https://www.npmjs.com/package/@extra-version/compare.min
 [:ledger:]: https://unpkg.com/@extra-version/compare/
