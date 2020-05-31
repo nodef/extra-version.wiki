@@ -35,11 +35,13 @@ x;
 
 ### references
 
+- [Semantic versioning](https://semver.org)
 - [semver: @isaacs](https://www.npmjs.com/package/semver)
 - [semver-utils : @coolaj86](https://www.npmjs.com/package/semver-utils)
 - [semver-parser: @asamuzaK](https://www.npmjs.com/package/semver-parser)
 - [parse-semver: @tunnckocore](https://www.npmjs.com/package/parse-semver)
 - [Array.from: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/from)
+- [What do the numbers in a version typically represent (i.e. v1.9.0.1)?: @Dillie-O](https://stackoverflow.com/a/65750/1413259)
 
 [:running:]: https://npm.runkit.com/@extra-version/from
 [:package:]: https://www.npmjs.com/package/@extra-version/from

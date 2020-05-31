@@ -27,6 +27,7 @@ x.toString();
 
 ### references
 
+- [Semantic versioning](https://semver.org)
 - [semver: @isaacs](https://www.npmjs.com/package/semver)
 - [semver-utils : @coolaj86](https://www.npmjs.com/package/semver-utils)
 

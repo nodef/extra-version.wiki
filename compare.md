@@ -37,6 +37,7 @@ version.compare(x, y, null, v => v==='alpha'? '1':'0');
 
 ### references
 
+- [Semantic versioning](https://semver.org)
 - [semver: @isaacs](https://www.npmjs.com/package/semver)
 - [semver-compare: @substack](https://www.npmjs.com/package/semver-compare)
 - [String.prototype.localeCompare: MDN web docs](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/localeCompare)

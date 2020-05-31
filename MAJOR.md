@@ -15,6 +15,7 @@ y.toString();
 
 ### references
 
+- [Semantic versioning](https://semver.org)
 - [semver: @isaacs](https://www.npmjs.com/package/semver)
 
 [:running:]: https://npm.runkit.com/@extra-version/major

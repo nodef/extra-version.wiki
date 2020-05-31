@@ -16,6 +16,7 @@ version.RVERSION.test('1.2.0');
 
 ### references
 
+- [Semantic versioning](https://semver.org)
 - [semver: @isaacs](https://www.npmjs.com/package/semver)
 
 [:running:]: https://npm.runkit.com/@extra-version/rversion
