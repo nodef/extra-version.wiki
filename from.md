@@ -48,3 +48,4 @@ x;
 [from]: https://github.com/nodef/extra-version/wiki/from
 [parse]: https://github.com/nodef/extra-version/wiki/parse
 [stringify]: https://github.com/nodef/extra-version/wiki/stringify
+[:vhs:]: https://asciinema.org/a/335546

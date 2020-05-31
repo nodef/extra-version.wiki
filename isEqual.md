@@ -38,3 +38,4 @@ version.isEqual(x, y, null, v => v==='alpha'? '1':v);
 [:package:]: https://www.npmjs.com/package/@extra-version/is-equal
 [:moon:]: https://www.npmjs.com/package/@extra-version/is-equal.min
 [:ledger:]: https://unpkg.com/@extra-version/is-equal/
+[:vhs:]: https://asciinema.org/a/335548

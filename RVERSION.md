@@ -22,3 +22,4 @@ version.RVERSION.test('1.2.0');
 [:package:]: https://www.npmjs.com/package/@extra-version/rversion
 [:moon:]: https://www.npmjs.com/package/@extra-version/rversion.min
 [:ledger:]: https://unpkg.com/@extra-version/rversion/
+[:vhs:]: https://asciinema.org/a/335543

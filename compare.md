@@ -49,3 +49,4 @@ version.compare(x, y, null, v => v==='alpha'? '1':'0');
 [:ledger:]: https://unpkg.com/@extra-version/compare/
 [compare]: https://github.com/nodef/extra-version/wiki/compare
 [isEqual]: https://github.com/nodef/extra-version/wiki/isEqual
+[:vhs:]: https://asciinema.org/a/335545

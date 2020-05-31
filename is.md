@@ -24,3 +24,4 @@ version.is(null);
 [:package:]: https://www.npmjs.com/package/@extra-version/is
 [:moon:]: https://www.npmjs.com/package/@extra-version/is.min
 [:ledger:]: https://unpkg.com/@extra-version/is/
+[:vhs:]: https://asciinema.org/a/335547

@@ -21,3 +21,4 @@ y.toString();
 [:package:]: https://www.npmjs.com/package/@extra-version/patch
 [:moon:]: https://www.npmjs.com/package/@extra-version/patch.min
 [:ledger:]: https://unpkg.com/@extra-version/patch/
+[:vhs:]: https://asciinema.org/a/335542

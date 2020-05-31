@@ -34,3 +34,4 @@ x.toString();
 [:package:]: https://www.npmjs.com/package/@extra-version/version
 [:moon:]: https://www.npmjs.com/package/@extra-version/version.min
 [:ledger:]: https://unpkg.com/@extra-version/version/
+[:vhs:]: https://asciinema.org/a/335544

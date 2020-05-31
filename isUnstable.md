@@ -29,3 +29,4 @@ version.isUnstable(x);
 [:package:]: https://www.npmjs.com/package/@extra-version/is-unstable
 [:moon:]: https://www.npmjs.com/package/@extra-version/is-unstable.min
 [:ledger:]: https://unpkg.com/@extra-version/is-unstable/
+[:vhs:]: https://asciinema.org/a/335549

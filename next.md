@@ -39,3 +39,4 @@ y.toString();
 [:package:]: https://www.npmjs.com/package/@extra-version/next
 [:moon:]: https://www.npmjs.com/package/@extra-version/next.min
 [:ledger:]: https://unpkg.com/@extra-version/next/
+[:vhs:]: https://asciinema.org/a/335550

@@ -67,3 +67,4 @@ version.parse('lagaan@1.2.3.4', 7, -1);
 [from]: https://github.com/nodef/extra-version/wiki/from
 [parse]: https://github.com/nodef/extra-version/wiki/parse
 [stringify]: https://github.com/nodef/extra-version/wiki/stringify
+[:vhs:]: https://asciinema.org/a/335551
