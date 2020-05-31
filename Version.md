@@ -8,6 +8,7 @@ version.Version([major], [minor], [patch], [prerelease], [buildmetadata]);
 // prerelease:    pre-release (null)
 // buildmetadata: build metadata (null)
 ```
+
 [:running:]: https://npm.runkit.com/@extra-version/version
 [:vhs:]: https://asciinema.org/a/335513
 [:package:]: https://www.npmjs.com/package/@extra-version/version
