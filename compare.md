@@ -16,7 +16,7 @@ const version = require('extra-version');
 var x = version.from('1.2');
 var y = version.from('1.2.3');
 version.compare(x, y);
-// -1
+// -3
 
 var y = version.from('1.2.0');
 version.compare(x, y);

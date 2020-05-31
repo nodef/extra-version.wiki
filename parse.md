@@ -13,7 +13,7 @@ version.parse(s, [i], [lvl]);
 const version = require('extra-version');
 
 version.parse('1.2');
-[-1, null] // not a semver
+// [-1, null] (not a semver)
 
 version.parse('1.2.0');
 // [

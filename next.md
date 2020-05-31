@@ -26,7 +26,7 @@ y.toString();
 // '1.2.0-2.0'
 
 var s = version.from('2.0-0.0');
-var y = version.next(x, y);
+var y = version.next(x, s);
 y.toString();
 // '3.0.0-0.0'
 ```

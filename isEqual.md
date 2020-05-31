@@ -22,7 +22,7 @@ version.isEqual(x, y);
 
 var x = version.from('1.2-alpha');
 var y = version.from('1.2-1');
-version.isEqual(x, y, null, v => v==='alpha'? '1':'0');
+version.isEqual(x, y, null, v => v==='alpha'? '1':v);
 // true  (mapped alpha=1)
 ```
 
